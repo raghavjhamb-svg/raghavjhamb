@@ -4,12 +4,12 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Raghav Jhamb | Creative Producer</title>
-  <meta name="description" content="Creative producer making TVCs, reels, documentaries and corporate films for Paytm, Netflix India, GQ India, Prega News, Dabur, Mankind Pharma and more." />
+  <meta name="description" content="Raghav Jhamb is a creative producer with six years of TVCs, social reels, documentaries, influencer campaigns and corporate films for some of India's leading brands." />
   <link rel="canonical" href="https://raghavjhamb-svg.github.io/raghavjhamb/" />
   <meta name="theme-color" content="#0a0a0b" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Raghav Jhamb | Creative Producer" />
-  <meta property="og:description" content="TVCs, reels, documentaries and corporate films for Paytm, Netflix India, GQ India, Prega News and more." />
+  <meta property="og:description" content="Six years of TVCs, reels, documentaries, influencer campaigns and corporate films for some of India's leading brands." />
   <meta property="og:url" content="https://raghavjhamb-svg.github.io/raghavjhamb/" />
   <meta property="og:image" content="https://raghavjhamb-svg.github.io/raghavjhamb/assets/og.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -22,6 +22,7 @@
   </script>
   <style>
     :root {
+      color-scheme: dark; /* scrollbars, autofill and form controls follow the dark page */
       --bg: #0a0a0b;
       --bg-2: #121214;
       --surface: #17171a;
@@ -143,7 +144,11 @@
     .group { margin-top: clamp(2.5rem, 5vw, 4rem); }
     .group { animation: fade .35s ease; }
     @keyframes fade { from { opacity: 0; } }
+    .group { scroll-margin-top: 150px; }
     .group[hidden] { display: none; }
+    .more { margin-top: 1.1rem; min-height: 44px; padding: .5rem 1.15rem; border-radius: 999px; border: 1px solid var(--line); font-size: .9rem; font-weight: 500; transition: transform .1s ease-out, border-color .2s; touch-action: manipulation; }
+    .more:active { transform: scale(.97); }
+    .more[hidden] { display: none; }
     .group h3 { display: flex; align-items: baseline; gap: .75rem; margin-bottom: 1.25rem; font-size: 1.05rem; font-weight: 600; letter-spacing: 0; }
     .group-note { color: var(--muted); max-width: 64ch; margin: -0.5rem 0 1.25rem; }
     .group h3 small { color: var(--muted); font-weight: 500; font-size: .85rem; }
@@ -206,6 +211,10 @@
     .field input, .field textarea { width: 100%; min-height: 50px; padding: .85rem 1rem; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: 16px; transition: border-color .2s, box-shadow .2s; }
     .field input:focus, .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(233,180,76,.18); }
     .field textarea { resize: vertical; min-height: 140px; }
+    .field ::placeholder { color: #918c82; opacity: 1; }
+    .field label small { font-weight: 500; color: #918c82; }
+    .field [aria-invalid="true"] { border-color: #f59b8b; }
+    .field-error { color: #f59b8b; font-size: .85rem; }
     .form-status { min-height: 1.5rem; font-size: .95rem; }
     .form-status.ok { color: #9fd99b; }
     .form-status.err { color: #f59b8b; }
@@ -243,6 +252,7 @@
       .contact-info .big:hover { color: var(--accent); }
       .modal-close:hover { background: rgba(244,241,234,.25); }
       .motion-toggle:hover { border-color: var(--text); background: rgba(12,12,14,.7); }
+      .more:hover { border-color: rgba(255,255,255,.35); }
     }
 
     /* Reveal */
@@ -360,23 +370,23 @@
         <div class="group reveal" data-group="reels">
           <h3>Social reels <small>19 films</small></h3>
           <div class="grid grid-tall">
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DP0g-KOCQCm/"><span class="card-media"><img src="assets/work/colocal-diwali.webp" alt="" width="540" height="960" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Colocal Chocolates</span><span class="title">The Colocal Diwali</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/Df4kw_kSLVZ/"><span class="card-media"><img src="assets/work/uc-recharge.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Spa at Home in 45 Mins</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DcK10sSSbXb/"><span class="card-media"><img src="assets/work/voylla-rakhi-brothers.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">Who Said Rakhi Is Only About Brothers?</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DcBM37nS49Z/"><span class="card-media"><img src="assets/work/voylla-rakhi-rituals.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">The Rituals Stay the Same</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DbvMYqOy6Kk/"><span class="card-media"><img src="assets/work/voylla-rakhi-gift.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">One Voylla Gift Can Change Your Rakhi</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/Db5sPVDSfug/"><span class="card-media"><img src="assets/work/voylla-rakhi-maggi.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">From Maggi Fights to PS5 Wars</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DP0g-KOCQCm/"><span class="card-media"><img src="assets/work/colocal-diwali.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Colocal Chocolates</span><span class="title">The Colocal Diwali</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/Df4kw_kSLVZ/"><span class="card-media"><img src="assets/work/uc-recharge.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Spa at Home in 45 Mins</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DcK10sSSbXb/"><span class="card-media"><img src="assets/work/voylla-rakhi-brothers.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">Who Said Rakhi Is Only About Brothers?</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DcBM37nS49Z/"><span class="card-media"><img src="assets/work/voylla-rakhi-rituals.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">The Rituals Stay the Same</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DbvMYqOy6Kk/"><span class="card-media"><img src="assets/work/voylla-rakhi-gift.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">One Voylla Gift Can Change Your Rakhi</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/Db5sPVDSfug/"><span class="card-media"><img src="assets/work/voylla-rakhi-maggi.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Voylla</span><span class="title">From Maggi Fights to PS5 Wars</span></span></button>
             <button class="card" type="button" data-cat="reels" data-video="https://youtube.com/shorts/vjW3cBuOZUk"><span class="card-media"><img src="https://i.ytimg.com/vi/vjW3cBuOZUk/maxresdefault.jpg" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Manforce</span><span class="title">Abki Baar VotingVirgin Mat Bano Yaar</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/p/DLotdmRh7kx/"><span class="card-media"><img src="assets/work/centrum-cult.webp" alt="" width="720" height="1170" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Centrum</span><span class="title">Cult x Centrum Recharge</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/p/DJ9Fh7vMMtm/"><span class="card-media"><img src="assets/work/centrum-football.webp" alt="" width="720" height="1268" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Centrum</span><span class="title">Recharge Women's Football League</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DMISx2ssmt8/"><span class="card-media"><img src="assets/work/paytm-upi-history.webp" alt="" width="720" height="1273" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">UPI history, downloadable as PDF or Excel</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DGAmL-toajh/"><span class="card-media"><img src="assets/work/skyy-isf-1.webp" alt="" width="720" height="1269" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Skyy Vodka</span><span class="title">Indian Sneaker Festival 2025</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DF-T2YhzsYV/"><span class="card-media"><img src="assets/work/skyy-isf-2.webp" alt="" width="720" height="1273" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Skyy Vodka</span><span class="title">Indian Sneaker Festival 2025, part 2</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DLpRchqPuNU/"><span class="card-media"><img src="assets/work/paytm-bijli-bill.webp" alt="" width="720" height="1271" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Bijli ka Bill Hai ya Horror Thrill</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DLRkfOBpIlh/"><span class="card-media"><img src="assets/work/paytm-total-balance.webp" alt="" width="720" height="1279" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Check Your Total Balance on Paytm</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DLCjx2hirV3/"><span class="card-media"><img src="assets/work/paytm-mid-20s.webp" alt="" width="720" height="1279" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">People in Their Mid 20s</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DJ6RcYZMx6T/"><span class="card-media"><img src="assets/work/paytm-trends.webp" alt="" width="720" height="1269" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Trends ke Peeche</span></span></button>
-            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DGu0OCpsv2n/"><span class="card-media"><img src="assets/work/paytm-kharche.webp" alt="" width="720" height="1281" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Kharche Peeche Pade Hai?</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/p/DLotdmRh7kx/"><span class="card-media"><img src="assets/work/centrum-cult.webp" alt="" width="480" height="780" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Centrum</span><span class="title">Cult x Centrum Recharge</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/p/DJ9Fh7vMMtm/"><span class="card-media"><img src="assets/work/centrum-football.webp" alt="" width="480" height="846" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Centrum</span><span class="title">Recharge Women's Football League</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DMISx2ssmt8/"><span class="card-media"><img src="assets/work/paytm-upi-history.webp" alt="" width="480" height="848" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">UPI history, downloadable as PDF or Excel</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DGAmL-toajh/"><span class="card-media"><img src="assets/work/skyy-isf-1.webp" alt="" width="480" height="846" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Skyy Vodka</span><span class="title">Indian Sneaker Festival 2025</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DF-T2YhzsYV/"><span class="card-media"><img src="assets/work/skyy-isf-2.webp" alt="" width="480" height="848" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Skyy Vodka</span><span class="title">Indian Sneaker Festival 2025, part 2</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DLpRchqPuNU/"><span class="card-media"><img src="assets/work/paytm-bijli-bill.webp" alt="" width="480" height="848" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Bijli ka Bill Hai ya Horror Thrill</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DLRkfOBpIlh/"><span class="card-media"><img src="assets/work/paytm-total-balance.webp" alt="" width="480" height="852" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Check Your Total Balance on Paytm</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DLCjx2hirV3/"><span class="card-media"><img src="assets/work/paytm-mid-20s.webp" alt="" width="480" height="852" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">People in Their Mid 20s</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DJ6RcYZMx6T/"><span class="card-media"><img src="assets/work/paytm-trends.webp" alt="" width="480" height="846" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Trends ke Peeche</span></span></button>
+            <button class="card" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DGu0OCpsv2n/"><span class="card-media"><img src="assets/work/paytm-kharche.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">Kharche Peeche Pade Hai?</span></span></button>
             <button class="card wide" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/C_sUJJetJzt/"><span class="card-media"><img src="assets/work/paytm-soundbox.webp" alt="" width="1280" height="605" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Paytm</span><span class="title">OG's Pizza thrives with the Made-in-India Paytm Soundbox</span></span></button>
             <button class="card wide" type="button" data-cat="reels" data-video="https://www.instagram.com/reel/DZAbxRLPzU-/"><span class="card-media"><img src="assets/work/yodley-crunch.webp" alt="" width="720" height="406" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Yodley</span><span class="title">Crunch Loud. Snack Louder.</span></span></button>
           </div>
@@ -386,14 +396,14 @@
           <h3>Influencer marketing <small>8 collaborations</small></h3>
           <p class="group-note">Creator-led campaigns for Urban Company.</p>
           <div class="grid grid-tall">
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/Dds4a93Jc06/"><span class="card-media"><img src="assets/work/inf-battatawada.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Revamp by Urban Company</span><span class="title">@battatawada</span></span></button>
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DdTf9yesIS2/"><span class="card-media"><img src="assets/work/inf-sherryshroff.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Revamp by Urban Company</span><span class="title">Sherry Shroff</span></span></button>
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DU5oaAujId9/"><span class="card-media"><img src="assets/work/inf-debinabon.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Revamp by Urban Company</span><span class="title">Debina Bonnerjee</span></span></button>
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcJEIM-PxGg/"><span class="card-media"><img src="assets/work/inf-archanapuransingh.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Archana Puran Singh</span></span></button>
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcL1rxXzoIQ/"><span class="card-media"><img src="assets/work/inf-mahlyf.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">@mahlyf_mahrulez</span></span></button>
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcLCahcRr2Y/"><span class="card-media"><img src="assets/work/inf-vishnukaushal.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Vishnu Kaushal</span></span></button>
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcFoPTssxBE/"><span class="card-media"><img src="assets/work/inf-farahkhan.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Farah Khan</span></span></button>
-            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcJBgWARdfy/"><span class="card-media"><img src="assets/work/inf-salonayyy.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">@salonayyy</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/Dds4a93Jc06/"><span class="card-media"><img src="assets/work/inf-battatawada.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Revamp by Urban Company</span><span class="title">@battatawada</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DdTf9yesIS2/"><span class="card-media"><img src="assets/work/inf-sherryshroff.webp" alt="" width="480" height="852" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Revamp by Urban Company</span><span class="title">Sherry Shroff</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DU5oaAujId9/"><span class="card-media"><img src="assets/work/inf-debinabon.webp" alt="" width="480" height="852" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Revamp by Urban Company</span><span class="title">Debina Bonnerjee</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcJEIM-PxGg/"><span class="card-media"><img src="assets/work/inf-archanapuransingh.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Archana Puran Singh</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcL1rxXzoIQ/"><span class="card-media"><img src="assets/work/inf-mahlyf.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">@mahlyf_mahrulez</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcLCahcRr2Y/"><span class="card-media"><img src="assets/work/inf-vishnukaushal.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Vishnu Kaushal</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcFoPTssxBE/"><span class="card-media"><img src="assets/work/inf-farahkhan.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">Farah Khan</span></span></button>
+            <button class="card" type="button" data-cat="influencer" data-video="https://www.instagram.com/p/DcJBgWARdfy/"><span class="card-media"><img src="assets/work/inf-salonayyy.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Urban Company</span><span class="title">@salonayyy</span></span></button>
           </div>
         </div>
 
@@ -415,8 +425,8 @@
         <div class="group reveal" data-group="fashion">
           <h3>Fashion <small>2 films</small></h3>
           <div class="grid grid-tall">
-            <button class="card" type="button" data-cat="fashion" data-video="https://www.instagram.com/p/DNXo_fmokgj/"><span class="card-media"><img src="assets/work/volcape-florals.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Volcape</span><span class="title">Florals in Full Power Mode</span></span></button>
-            <button class="card" type="button" data-cat="fashion" data-video="https://www.instagram.com/p/DNDxEhuI7oU/"><span class="card-media"><img src="assets/work/volcape-prints.webp" alt="" width="720" height="1280" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Volcape</span><span class="title">Prints, But Make It Versatile</span></span></button>
+            <button class="card" type="button" data-cat="fashion" data-video="https://www.instagram.com/p/DNXo_fmokgj/"><span class="card-media"><img src="assets/work/volcape-florals.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Volcape</span><span class="title">Florals in Full Power Mode</span></span></button>
+            <button class="card" type="button" data-cat="fashion" data-video="https://www.instagram.com/p/DNDxEhuI7oU/"><span class="card-media"><img src="assets/work/volcape-prints.webp" alt="" width="480" height="854" loading="lazy" decoding="async" /><span class="play"><span><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15l13-7.5z"/></svg></span></span></span><span class="card-meta"><span class="brand">Volcape</span><span class="title">Prints, But Make It Versatile</span></span></button>
           </div>
         </div>
 
@@ -514,7 +524,7 @@
           <input type="hidden" name="_subject" value="New message from portfolio contact form" />
           <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required /></div>
           <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required /></div>
-          <div class="field"><label for="project">Project type</label><input id="project" name="project" type="text" placeholder="TVC, reels, documentary, corporate film" /></div>
+          <div class="field"><label for="project">Project type <small>(optional)</small></label><input id="project" name="project" type="text" placeholder="TVC, reels, documentary, corporate film" /></div>
           <div class="field"><label for="message">Project details</label><textarea id="message" name="message" required></textarea></div>
           <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
           <div><button class="btn btn-primary" type="submit" id="submitBtn">Send message</button></div>
@@ -558,6 +568,33 @@
       const header = $('#header');
       // the bar is stuck whenever the content that follows it has slid up underneath; checked on every scroll so a jump into the middle of the section is caught too
       const bar = $('.filters-bar'), workTop = $('#workTop');
+
+      // "All" shows the first rows of each grid so About and Contact stay within reach;
+      // choosing a format, or "Show all", opens the rest. Rows are counted from the live column count.
+      let filterTag = 'all';
+      const grids = $$('.group .grid');
+      const fit = grid => {
+        const cards = $$('.card', grid), cols = getComputedStyle(grid).gridTemplateColumns.split(' ').length;
+        const rows = grid.classList.contains('grid-tall') ? (cols <= 2 ? 2 : 1) : (cols === 1 ? 3 : 2);
+        const open = grid.dataset.open === '1' || filterTag !== 'all';
+        cards.forEach((c, i) => { c.hidden = !open && i >= cols * rows; });
+        const more = grid.nextElementSibling;
+        more.hidden = filterTag !== 'all' || cards.length <= cols * rows;
+        more.textContent = grid.dataset.open === '1' ? 'Show fewer' : `Show all ${cards.length}`;
+        more.setAttribute('aria-expanded', String(grid.dataset.open === '1'));
+      };
+      grids.forEach(grid => {
+        const more = Object.assign(document.createElement('button'), { type: 'button', className: 'more' });
+        grid.after(more);
+        more.addEventListener('click', () => {
+          const wasOpen = grid.dataset.open === '1';
+          grid.dataset.open = wasOpen ? '0' : '1';
+          fit(grid);
+          if (wasOpen) grid.closest('.group').scrollIntoView({ block: 'start' });
+        });
+        fit(grid);
+      });
+      addEventListener('resize', () => grids.forEach(fit));
       const onScroll = () => {
         header.classList.toggle('scrolled', scrollY > 40);
         bar.classList.toggle('stuck', workTop.getBoundingClientRect().top < bar.getBoundingClientRect().bottom - 1);
@@ -580,6 +617,7 @@
         const tag = chip.dataset.filter;
         $$('.chip').forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
         $$('.group').forEach(g => { g.hidden = tag !== 'all' && g.dataset.group !== tag; });
+        filterTag = tag; grids.forEach(fit);
         // centre the chosen chip in its own row only; scrollIntoView would also shove the page sideways
         const row = chip.parentElement; row.scrollTo({ left: chip.offsetLeft - row.offsetLeft - (row.clientWidth - chip.offsetWidth) / 2, behavior: 'smooth' });
         // the list just changed length: bring its start back under the bar
@@ -588,6 +626,7 @@
 
       // Video modal: YouTube and Instagram play inline, anything else opens in a new tab
       const modal = $('#videoModal'), frame = $('#videoFrame'), dialog = $('.modal-dialog');
+      const page = $$('body > :not(#videoModal):not(script)'); // made inert while the player is open, so Tab cannot leave it
       let lastFocus = null;
       const embedFor = url => {
         const yt = url.match(/(?:youtu\.be\/|v=|shorts\/)([\w-]{11})/);
@@ -599,6 +638,7 @@
       const closeModal = () => {
         modal.classList.remove('open'); modal.setAttribute('aria-hidden', 'true');
         frame.src = 'about:blank'; document.body.style.overflow = '';
+        page.forEach(el => { el.inert = false; });
         lastFocus && lastFocus.focus();
       };
       $$('.card').forEach(card => card.addEventListener('click', () => {
@@ -606,12 +646,13 @@
         if (!e) { window.open(url, '_blank', 'noopener'); return; }
         lastFocus = card;
         dialog.classList.toggle('tall', e.tall);
-        frame.src = e.src;
+        frame.src = e.src; frame.title = `${$('.brand', card).textContent}: ${$('.title', card).textContent}`;
         // grow out of the thumbnail that was pressed; closing returns along the same path
         const r = $('.card-media', card).getBoundingClientRect();
         dialog.style.transformOrigin = `${r.left + r.width / 2 - (innerWidth - dialog.offsetWidth) / 2}px ${r.top + r.height / 2 - (innerHeight - dialog.offsetHeight) / 2}px`;
         modal.classList.add('open'); modal.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
+        page.forEach(el => { el.inert = true; });
         $('.modal-close').focus();
       }));
       $$('[data-close]').forEach(el => el.addEventListener('click', closeModal));
@@ -619,13 +660,24 @@
 
       // Contact form
       const form = $('#contactForm'), status = $('#formStatus'), submitBtn = $('#submitBtn');
+      const fieldMessages = { name: 'Enter your name.', email: 'Enter an email address, like name@example.com.', message: 'Tell me a little about the project.' };
+      const fieldError = (el, msg) => {
+        let err = $(`#${el.id}-error`);
+        if (!err) { err = Object.assign(document.createElement('p'), { id: `${el.id}-error`, className: 'field-error' }); el.after(err); }
+        err.textContent = msg; err.hidden = !msg;
+        if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', err.id); }
+        else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+      };
+      form.addEventListener('input', e => { if (e.target.hasAttribute('aria-invalid')) fieldError(e.target, ''); });
       form.addEventListener('submit', async e => {
         e.preventDefault();
         const data = new FormData(form);
-        if (!data.get('name').trim() || !data.get('email').trim() || !data.get('message').trim()) {
-          status.className = 'form-status err'; status.textContent = 'Please fill in your name, email and project details.';
-          (form.querySelector(':invalid') || $('#name')).focus(); return;
-        }
+        const bad = $$('[required]', form).filter(el => {
+          const ok = el.value.trim() !== '' && el.checkValidity();
+          fieldError(el, ok ? '' : fieldMessages[el.name]);
+          return !ok;
+        });
+        if (bad.length) { status.className = 'form-status'; status.textContent = ''; bad[0].focus(); return; }
         status.className = 'form-status'; status.textContent = 'Sending...'; submitBtn.disabled = true;
         try {
           const r = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
